@@ -8,8 +8,8 @@ use Closure;
 use pocketmine\item\Item;
 use pocketmine\plugin\PluginBase;
 use pocketmine\utils\Config;
-use poggit\libasynql\DataConnector;
-use poggit\libasynql\libasynql;
+use ree_jp\stackstorage\libs\poggit\libasynql\DataConnector;
+use ree_jp\stackstorage\libs\poggit\libasynql\libasynql;
 use ree_jp\stackstorage\api\ItemService;
 
 class StackStorageHelper implements IStackStorageHelper

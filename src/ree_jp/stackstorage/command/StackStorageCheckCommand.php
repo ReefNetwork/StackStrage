@@ -6,7 +6,7 @@ use pocketmine\command\Command;
 use pocketmine\command\CommandSender;
 use pocketmine\plugin\Plugin;
 use pocketmine\plugin\PluginOwned;
-use poggit\libasynql\SqlError;
+use ree_jp\stackstorage\libs\poggit\libasynql\SqlError;
 use ree_jp\stackstorage\api\StackStorageAPI;
 use ree_jp\stackstorage\sql\StackStorageHelper;
 

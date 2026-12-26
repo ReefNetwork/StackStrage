@@ -3,9 +3,9 @@
 namespace ree_jp\stackstorage;
 
 use Exception;
-use muqsit\invmenu\InvMenu;
-use muqsit\invmenu\transaction\InvMenuTransaction;
-use muqsit\invmenu\transaction\InvMenuTransactionResult;
+use ree_jp\stackstorage\libs\muqsit\invmenu\InvMenu;
+use ree_jp\stackstorage\libs\muqsit\invmenu\transaction\InvMenuTransaction;
+use ree_jp\stackstorage\libs\muqsit\invmenu\transaction\InvMenuTransactionResult;
 use pocketmine\item\Item;
 use pocketmine\item\VanillaItems;
 use pocketmine\nbt\LittleEndianNbtSerializer;
@@ -132,6 +132,16 @@ class StackStorageService
             $item = StackStorageAPI::$instance->setStoredNbtTag($tran->getOut());
             $cacheItem = StackStorageAPI::$instance->setStoredNbtTag($this->getCache($item, $tran->getAction()->getSlot()));
             if ($item->getCount() > $cacheItem->getCount()) throw new Exception("could not reduce items(There is no number)");
+
+            if ($item->getMaxStackSize() === 1 && $item->getCount() > 1) {
+                $give = (clone $cacheItem)->setCount(1);
+                $inv = $tran->getPlayer()->getInventory();
+                if ($inv->canAddItem($give)) {
+                    $this->api->remove($this->xuid, $give);
+                    $inv->addItem($give);
+                }
+                return $tran->discard();
+            }
 
             $this->api->remove($this->xuid, $cacheItem->setCount($item->getCount()));
 //            } catch (Exception $e) {
