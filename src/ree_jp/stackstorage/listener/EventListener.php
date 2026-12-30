@@ -10,7 +10,7 @@ use pocketmine\event\player\PlayerQuitEvent;
 use ree_jp\stackstorage\api\StackStorageAPI;
 use ree_jp\stackstorage\sql\Queue;
 use ree_jp\stackstorage\StackStoragePlugin;
-use SOFe\AwaitGenerator\Await;
+use ree_jp\stackstorage\libs\SOFe\AwaitGenerator\Await;
 
 class EventListener implements Listener
 {

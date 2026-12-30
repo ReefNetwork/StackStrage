@@ -5,12 +5,12 @@ namespace ree_jp\stackstorage\migrate;
 use Exception;
 use Generator;
 use pocketmine\item\Item;
-use poggit\libasynql\SqlError;
+use ree_jp\stackstorage\libs\poggit\libasynql\SqlError;
 use ree_jp\stackstorage\api\StackStorageAPI;
 use ree_jp\stackstorage\sql\Queue;
 use ree_jp\stackstorage\sql\StackStorageHelper;
 use ree_jp\stackstorage\StackStoragePlugin;
-use SOFe\AwaitGenerator\Await;
+use ree_jp\stackstorage\libs\SOFe\AwaitGenerator\Await;
 
 class MigrateV2
 {

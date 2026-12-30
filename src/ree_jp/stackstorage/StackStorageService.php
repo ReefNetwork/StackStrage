@@ -3,9 +3,9 @@
 namespace ree_jp\stackstorage;
 
 use Exception;
-use muqsit\invmenu\InvMenu;
-use muqsit\invmenu\transaction\InvMenuTransaction;
-use muqsit\invmenu\transaction\InvMenuTransactionResult;
+use ree_jp\stackstorage\libs\muqsit\invmenu\InvMenu;
+use ree_jp\stackstorage\libs\muqsit\invmenu\transaction\InvMenuTransaction;
+use ree_jp\stackstorage\libs\muqsit\invmenu\transaction\InvMenuTransactionResult;
 use pocketmine\item\Item;
 use pocketmine\item\VanillaItems;
 use pocketmine\nbt\LittleEndianNbtSerializer;

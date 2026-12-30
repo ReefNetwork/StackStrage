@@ -4,7 +4,7 @@
 namespace ree_jp\stackstorage;
 
 use JetBrains\PhpStorm\Pure;
-use muqsit\invmenu\InvMenuHandler;
+use ree_jp\stackstorage\libs\muqsit\invmenu\InvMenuHandler;
 use pocketmine\plugin\PluginBase;
 use pocketmine\scheduler\ClosureTask;
 use ree_jp\stackstorage\api\StackStorageAPI;
@@ -13,7 +13,7 @@ use ree_jp\stackstorage\command\StackStorageCommand;
 use ree_jp\stackstorage\listener\EventListener;
 use ree_jp\stackstorage\sql\Queue;
 use ree_jp\stackstorage\sql\StackStorageHelper;
-use SOFe\AwaitGenerator\Await;
+use ree_jp\stackstorage\libs\SOFe\AwaitGenerator\Await;
 
 class StackStoragePlugin extends PluginBase
 {

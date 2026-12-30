@@ -6,8 +6,8 @@ use Closure;
 use Generator;
 use pocketmine\item\Item;
 use pocketmine\Server;
-use poggit\libasynql\SqlError;
-use SOFe\AwaitGenerator\Await;
+use ree_jp\stackstorage\libs\poggit\libasynql\SqlError;
+use ree_jp\stackstorage\libs\SOFe\AwaitGenerator\Await;
 
 class Queue
 {

@@ -6,8 +6,8 @@ namespace ree_jp\stackstorage\api;
 
 use Closure;
 use Generator;
-use muqsit\invmenu\InvMenu;
-use muqsit\invmenu\type\InvMenuTypeIds;
+use ree_jp\stackstorage\libs\muqsit\invmenu\InvMenu;
+use ree_jp\stackstorage\libs\muqsit\invmenu\type\InvMenuTypeIds;
 use pocketmine\item\Item;
 use pocketmine\nbt\LittleEndianNbtSerializer;
 use pocketmine\nbt\NbtDataException;
@@ -15,12 +15,12 @@ use pocketmine\player\Player;
 use pocketmine\scheduler\ClosureTask;
 use pocketmine\Server;
 use pocketmine\utils\TextFormat;
-use poggit\libasynql\SqlError;
+use ree_jp\stackstorage\libs\poggit\libasynql\SqlError;
 use ree_jp\stackstorage\sql\Queue;
 use ree_jp\stackstorage\sql\StackStorageHelper;
 use ree_jp\stackstorage\StackStoragePlugin;
 use ree_jp\stackstorage\StackStorageService;
-use SOFe\AwaitGenerator\Await;
+use ree_jp\stackstorage\libs\SOFe\AwaitGenerator\Await;
 
 class StackStorageAPI implements IStackStorageAPI
 {
